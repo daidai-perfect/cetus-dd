@@ -1,1 +1,0 @@
-import{bq as m}from"./index-BQDwbh3l.js";const _=800,u=1440,o=20,s=12,i=460,c=1160;function e(t){if(t>=c)return i;const n=Math.min(t,u),a=Math.max(n-o*2,0),h=Math.max(a-s,0),L=c-o*2-s;return Math.max(1,Math.floor(h*i/L))}function W(){const t=m(),n=t.windowWidth<_;return{...t,isApp:n,isDesktop:!n}}const d=e,r=e;export{s as L,d as a,r as g,W as u};
