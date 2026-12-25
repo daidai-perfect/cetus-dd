@@ -1,1 +1,0 @@
-import{bq as o}from"./index-DJVjHGRb.js";const n=800,_=20,I=12,L=538,c=460,i=L+I+c,e=i+_*2;function a(){const s=o(),t=s.windowWidth<n;return{...s,isApp:t,isDesktop:!t}}const T=a;export{I as L,L as a,i as b,c,T as d,e,n as f,a as u};
