@@ -1,0 +1,1 @@
+import{bq as _}from"./index-D1u5SDZh.js";const c=800,L=1440,n=20,o=12,e=538,i=460,E=e+o+i,I=E+n*2,M=L-n*2-o-i;function d(t){return Math.min(Math.max(t,I),L)-n*2-o-i}function T(){const t=_(),s=t.windowWidth<c,a=d(t.windowWidth);return{...t,isApp:s,isDesktop:!s,leftWidth:a}}const W=T;export{o as L,e as a,E as b,i as c,L as d,M as e,W as f,I as g,c as h,T as u};
