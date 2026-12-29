@@ -1,0 +1,1 @@
+import{dd as o,de as a}from"./index-DVfOjmCV.js";function b(e,i){return e>i}function h(e,i,s){for(var t=-1,l=e.length;++t<l;){var d=e[t],n=i(d);if(n!=null&&(f===void 0?n===n&&!o(n):s(n,f)))var f=n,m=d}return m}function g(e,i){return e&&e.length?h(e,a(i),b):void 0}export{g as m};
