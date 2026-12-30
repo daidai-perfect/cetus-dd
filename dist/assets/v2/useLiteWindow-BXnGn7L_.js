@@ -1,0 +1,1 @@
+import{bq as a}from"./index-Cwnot3pU.js";const c=800,L=1440,n=20,o=12,e=648,i=460,E=e+o+i,I=E+n*2,W=L-n*2-o-i;function d(t){return Math.min(Math.max(t,I),L)-n*2-o-i}function T(){const t=a(),s=t.windowWidth<c,_=d(t.windowWidth);return{...t,isApp:s,isDesktop:!s,leftWidth:_}}const h=T;export{W as L,h as a,E as b,e as c,i as d,o as e,I as f,c as g,T as u};
