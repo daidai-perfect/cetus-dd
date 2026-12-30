@@ -1,0 +1,1 @@
+import{j as n,F as i,n as r}from"./vendor-Bd4Uk2j5.js";function o({positionStyle:e="fixed",bg:t="background"}){return n.jsx(i,{w:"100%",h:"100%",position:e,left:"0px",top:"0px",zIndex:"99999",alignItems:"center",justifyContent:"center",bg:t,children:n.jsx(r,{size:"xl",color:"primary",thickness:"4px"})})}export{o as L};
