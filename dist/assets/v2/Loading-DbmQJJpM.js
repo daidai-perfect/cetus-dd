@@ -1,1 +1,0 @@
-import{j as e,F as i,o}from"./vendor-DoNwubfI.js";function s({positionStyle:n="fixed",bg:t="background"}){return e.jsx(i,{w:"100%",h:"100%",position:n,left:"0px",top:"0px",zIndex:"99999",alignItems:"center",justifyContent:"center",bg:t,children:e.jsx(o,{size:"xl",color:"primary",thickness:"4px"})})}export{s as L};
